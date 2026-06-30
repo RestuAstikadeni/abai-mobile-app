@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.activity.QuizActivity">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidelineQuiz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.08" />
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/CardView.Light"
+        tools:ignore="MissingConstraints" />
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/lightBlue"
+        app:popupTheme="@color/white"
+        app:title="Kuis"
+        tools:ignore="MissingConstraints" />
+
+    <TextView
+        android:id="@+id/tv_quiz_number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        tools:text="1/3"
+        android:gravity="center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/guidelineQuiz"/>
+
+    <TextView
+        android:id="@+id/quiz_question"
+        android:layout_width="350dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/tv_border_quiz_question"
+        tools:text="Mengapa Awang Gading memutuskan untuk mengambil bayi perempuan yang ditemukan di dalam keranjang?"
+        android:padding="20dp"
+        app:autoSizeTextType="uniform"
+        app:autoSizeMinTextSize="16sp"
+        app:autoSizeMaxTextSize="20sp"
+        app:autoSizeStepGranularity="2sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_quiz_number"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/quiz_question"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Button
+            android:backgroundTint="@color/white"
+            android:id="@+id/button_option_one"
+            android:layout_width="350dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="20dp"
+            android:padding="5dp"
+            tools:text="djdjjofonfon"
+            android:clickable="true"
+            android:focusable="true" />
+
+        <Button
+            android:backgroundTint="@color/white"
+            android:id="@+id/button_option_two"
+            android:layout_width="350dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="20dp"
+            android:padding="5dp"
+            tools:text="Air tersebut membentuk sebuah danau berwarna-warni yang dikenal sebagai Telaga Warna"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <Button
+            android:backgroundTint="@color/white"
+            android:id="@+id/button_option_three"
+            android:layout_width="350dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="20dp"
+            android:padding="5dp"
+            tools:text="djdjjofonfon"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <Button
+            android:backgroundTint="@color/white"
+            android:id="@+id/button_option_four"
+            android:layout_width="350dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="20dp"
+            android:padding="5dp"
+            tools:text="djdjjofonfon"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/tv_correct_answer"
+            android:layout_width="350dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="5dp"
+            android:gravity="center"
+            tools:text="djdjjofonfon" />
+
+        <Button
+            android:id="@+id/tv_next_question"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:padding="5dp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:text="Soal Berikutnya ->"
+            android:textColor="@color/black" />
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
